@@ -1,16 +1,35 @@
-## Hi there 👋
+# Hello world, I'm DaringRocket71
 
-<!--
-**DaringRocket71/DaringRocket71** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Making bits behave. Open-source maintainer.
 
-Here are some ideas to get you started:
+> Terminal dweller. | CS student • TypeScript & React • learning Spanish • fountain pens
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### On my radar
+
+- performance
+- type systems
+
+### A few things about me
+
+- 🌱 Learning Danish and Latvian
+- 🗣️ Conversational Swedish
+- 📍 Based in Nice, France
+
+### Languages
+
+- Native French, learning Danish
+
+### Away from the keyboard
+
+- Never far from origami
+- Always up for a good book recommendation
+
+### Daily drivers
+
+- Python & PyTorch, TypeScript & Next.js, Scala, SQL, R, Elixir
+
+### Right now
+
+- 📍 Around Nice, France
+- 📚 Learning Go and Rust
+- 🧪 Exploring CLI design
